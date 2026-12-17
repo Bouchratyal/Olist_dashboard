@@ -1,0 +1,12 @@
+# Données brutes Olist (environ 120 Mo) : on ne les met pas sur GitHub
+data/raw/*
+!data/raw/.gitkeep
+
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets Streamlit
+.streamlit/secrets.toml
